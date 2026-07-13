@@ -39,7 +39,7 @@ body {
   background: #eee;
   border-radius: 50%;
   color: #888;
-  font-weight: 400;
+  font-weight: 400; 
   font-size: 16px;
   height: 24px;
   width: 24px;
@@ -78,7 +78,15 @@ button.cancel {
     font-weight: bold;
     font-size: 20px;
 }
-.one{
+.header-container{
     display:flex;
     justify-content: space-between;
+}
+.icon {
+  flex-shrink: 0;
+}
+.container {
+  display:flex;
+  flex-direction: column;
+  gap: 15px;
 }
