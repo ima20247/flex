@@ -35,19 +35,25 @@ body {
 ul {
     list-style: none;
     padding:0;
+    margin: 0;  /*agregado*/
+}
+/* agregado */
+li {
+    margin-bottom: 16px;
 }
 a {
     text-decoration: none;
     color: white;
     font-size: 24px;
-    padding: 16px
+    /* padding: 16px */
 }
 .header {
     font-size: 32px;
     font-weight: 900;
     display:flex;
     align-items: center;
-    padding-left: 16px;
+    /* padding-left: 16px; */
+    padding: 0 16px;
 }
 .container {
     display: flex;
@@ -55,18 +61,20 @@ a {
 }
 .sidebar {
     flex-shrink: 0;
+    padding: 16px; /*agregado*/
 }
 .cards-container {
     display: flex;
     flex-wrap:wrap;
     padding: 48px;
-    gap: 48px;
+    /* gap: 48px; */
+    gap: 32px;
 }
 
 .card {
     width: 300px;
     padding: 15px;
-    height: 200px;
+    /* height: 200px; */
 }
 .footer {
     display:flex;
